@@ -1,6 +1,6 @@
 # J&G Mesa de Ayuda TI · Frontend · Práctica U1-P1
 
-Proyecto base de la práctica U1-P2.
+Proyecto base de la práctica U1-P1.
 
 ## Requisitos
 
